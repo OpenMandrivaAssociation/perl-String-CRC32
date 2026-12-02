@@ -4,10 +4,10 @@
 Summary:	Perl interface for cyclic redundency check generation
 Name:		perl-%{modname}
 Version:	2.100
-Release:	2
+Release:	3
 License:	GPLv2 or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}
+Url:		https://metacpan.org/dist/String-CRC32
 Source0:	http://www.cpan.org/modules/by-module/String/%{modname}-%{version}.tar.gz
 BuildRequires:	make
 Buildrequires:	perl-devel
